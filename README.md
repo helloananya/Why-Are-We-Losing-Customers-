@@ -233,7 +233,6 @@ cd python
 python schema.py      # Create database schema
 python insert_data.py # Insert sample data
 
-
 # Option 2: Using SQLite directly
 cd sql
 sqlite3 customer_churn.db < schema.sql
